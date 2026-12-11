@@ -1,0 +1,44 @@
+#robi{font-family:Nunito,system-ui,sans-serif;max-width:860px;margin:0 auto;background:#fff;border-radius:22px;box-shadow:0 6px 24px rgba(31,58,95,.12);overflow:hidden;border:3px solid #a5d8ff}
+#robi .rb-head{display:flex;align-items:center;gap:14px;padding:14px 18px;background:linear-gradient(90deg,#4dabf7,#9775fa);color:#fff}
+#robi .rb-face{font-size:44px;line-height:1;background:#fff;border-radius:50%;width:62px;height:62px;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(0,0,0,.15);animation:rbBob 2.6s ease-in-out infinite}
+@keyframes rbBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+#robi .rb-title{font-size:1.25em;font-weight:800}
+#robi .rb-sub{font-size:.9em;opacity:.95}
+#robi .rb-reset{margin-left:auto;background:rgba(255,255,255,.22);color:#fff;border:2px solid rgba(255,255,255,.6);border-radius:999px;padding:6px 12px;font-weight:700;cursor:pointer;font-family:inherit;white-space:nowrap}
+#robi .rb-reset:hover{background:rgba(255,255,255,.35)}
+#robi .rb-log{height:min(62vh,560px);overflow-y:auto;padding:16px;background:#f4f9ff;display:flex;flex-direction:column;gap:10px}
+#robi .rb-row{display:flex;gap:8px;align-items:flex-start;max-width:92%}
+#robi .rb-av{font-size:26px;flex:0 0 auto}
+#robi .rb-msg{padding:10px 14px;border-radius:18px;line-height:1.45;font-size:1em;position:relative;word-wrap:break-word}
+#robi .rb-bot{background:#fff;border:2px solid #d0ebff;border-top-left-radius:6px;padding-right:38px;color:#1f3a5f}
+#robi .rb-user{align-self:flex-end;background:#9775fa;color:#fff;border-bottom-right-radius:6px;max-width:80%;font-weight:600}
+#robi .rb-say{position:absolute;top:6px;right:6px;border:0;background:#e7f5ff;border-radius:50%;width:26px;height:26px;cursor:pointer;font-size:13px;padding:0}
+#robi .rb-say:hover{background:#d0ebff}
+#robi .rb-typing{display:flex;gap:4px;align-self:flex-start;background:#fff;border:2px solid #d0ebff;padding:12px 16px}
+#robi .rb-typing span{width:8px;height:8px;border-radius:50%;background:#74c0fc;animation:rbDot 1s infinite}
+#robi .rb-typing span:nth-child(2){animation-delay:.15s}#robi .rb-typing span:nth-child(3){animation-delay:.3s}
+@keyframes rbDot{0%,80%,100%{opacity:.3;transform:scale(.8)}40%{opacity:1;transform:scale(1.1)}}
+#robi .rb-chips{display:flex;flex-wrap:wrap;gap:8px;padding-left:34px}
+#robi .rb-chips button,#robi .rb-inbtn{background:#fff;border:2px solid #9775fa;color:#6741d9;border-radius:999px;padding:5px 12px;font-weight:700;cursor:pointer;font-family:inherit;font-size:.92em;margin:2px 0}
+#robi .rb-chips button:hover,#robi .rb-inbtn:hover{background:#f3f0ff}
+#robi .rb-inbtn.rb-orange{border-color:#fd7e14;color:#e8590c;margin-top:6px}
+#robi .rb-inbtn.rb-ok{background:#d3f9d8;border-color:#37b24d;color:#2b8a3e}
+#robi .rb-inbtn.rb-no{background:#ffe3e3;border-color:#f03e3e;color:#c92a2a}
+#robi .rb-inbtn:disabled{cursor:default}
+#robi .rb-steps{margin:6px 0;display:flex;flex-direction:column;gap:4px}
+#robi .rb-link{color:#1971c2;font-weight:700;text-decoration:underline}
+#robi .rb-tag{background:#d3f9d8;border-radius:8px;padding:1px 8px;font-weight:800;font-size:.85em;margin-right:4px}
+#robi .rb-tag2{background:#ffe8cc}
+#robi .rb-p1{margin-top:6px}
+#robi .rb-p2{margin-top:6px;background:#fff4e6;border-radius:10px;padding:8px}
+#robi .rb-form{display:flex;gap:8px;padding:12px;background:#fff;border-top:2px solid #e7f5ff}
+#robi .rb-input{flex:1;border:2px solid #a5d8ff;border-radius:999px;padding:10px 16px;font-size:1.05em;font-family:inherit;outline:none;min-width:0}
+#robi .rb-input:focus{border-color:#4dabf7;box-shadow:0 0 0 3px #d0ebff}
+#robi .rb-send{background:#4dabf7;color:#fff;border:0;border-radius:999px;padding:0 20px;font-weight:800;font-size:1em;cursor:pointer;font-family:inherit}
+#robi .rb-send:hover{background:#339af0}
+#robi .rb-foot{font-size:.8em;color:#5c7080;padding:8px 16px 12px;background:#fff}
+@media (max-width:600px){#robi .rb-sub,#robi .rb-reset{display:none}#robi .rb-face{width:48px;height:48px;font-size:32px}}
+#robi .rb-pbar{height:12px;background:#e9ecef;border-radius:8px;overflow:hidden;margin:6px 0}
+#robi .rb-pbar span{display:block;height:100%;width:0;background:linear-gradient(90deg,#69db7c,#4dabf7,#9775fa);transition:width .3s}
+#robi .rb-ai{border-color:#d0bfff;background:#fbf9ff}
+#robi .rb-aitag{margin-top:8px;font-size:.78em;color:#7048e8;border-top:1px dashed #d0bfff;padding-top:4px}

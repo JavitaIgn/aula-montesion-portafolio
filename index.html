@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portafolio aula MonteSion</title>
+<meta name="claude:search" content="Portafolio de un proyecto de plataforma educativa Moodle para niños de 4° básico, hecho con apoyo de IA. Muestra cifras del proyecto, capturas del aula, un asistente tipo chat llamado Robi y una zona de juegos educativos que se puede jugar en la misma página. Estilo colorido y limpio, como un caso de estudio.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1c2e);--ink:light-dark(#1f3a5f,#e8f1fb);--soft:light-dark(#5c7080,#9fb3c8);--band:light-dark(#eef6ff,#15263d);--sky:#4dabf7;--coral:#ff6b6b;--sun:#ffd43b;--card:light-dark(#ffffff,#1a2f4a);--line:light-dark(#d0ebff,#284569)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,64px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+h1,h2,h3{line-height:1.08;margin:0 0 .4em;font-weight:900}
+h2{font-size:clamp(28px,3.4vw,40px)}h3{font-size:21px}
+p{max-width:68ch}
+img{max-width:100%;display:block;border-radius:14px}
+a{color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--sky);color:#0b2440;padding-bottom:0}
+.hero .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,3vw,44px);align-items:end}
+.hero h1{font-size:clamp(34px,4.6vw,52px);color:#0b2440}
+.hero p{font-size:18px;font-weight:600}
+.who{font-size:19px;margin:0 0 12px;color:#0b2440}.who a{font-weight:800;text-decoration:none;border-bottom:2px solid #0b2440}
+.tag{display:inline-block;background:var(--sun);color:#0b2440;border-radius:999px;padding:4px 14px;font-weight:800;font-size:15px;margin-bottom:14px}
+.demo{background:#fff;border-radius:22px 22px 0 0;box-shadow:0 -6px 30px rgba(11,36,64,.18);overflow:hidden}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;padding:10px;background:#0b2440}
+.tabs button{font:800 15px Nunito,sans-serif;border:0;border-radius:999px;padding:10px 16px;min-height:44px;background:#1f3a5f;color:#fff;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--sun);color:#0b2440}
+.tabs button:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.demo iframe{display:block;width:100%;height:min(74vh,640px);border:0;background:#f4f9ff}
+.hint{font-size:14px;margin:10px 0 0;color:#0b2440;opacity:.85}
+@media(max-width:860px){.hero .in{grid-template-columns:1fr}}
+</style>
+<header class="band hero">
+ <div class="in">
+  <div>
+   <p class="who"><b>Javiera Quezada</b> · <a href="tel:+56945709461">+56 9 4570 9461</a></p>
+   <span class="tag">Proyecto 2026 · con apoyo de IA</span>
+   <h1>Un aula virtual que los niños quieren abrir</h1>
+   <p>Implementé el aula Moodle de un colegio online de 4° básico: contenido completo de tres asignaturas, un asistente para los alumnos, una zona de juegos y un sistema de premios. Trabajé con un asistente de IA (Claude): yo definí lo que se necesitaba, revisé el resultado y aprobé cada cambio.</p>
+   <p class="hint">Pruébalo aquí al lado: son los mismos juegos y el mismo asistente que usan los alumnos.</p>
+  </div>
+  <div class="demo">
+   <div class="tabs" role="tablist" id="tabs"></div>
+   <iframe id="frame" title="Demo jugable" src="demo-juegos-historia.html" loading="lazy"></iframe>
+  </div>
+ </div>
+</header>
+
+<style>
+.nums{background:#0b2440;color:#fff}
+.nums .in{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px}
+.nums b{display:block;font-size:clamp(34px,4vw,48px);line-height:1;color:var(--sun)}
+.nums span{font-weight:700;font-size:15px;opacity:.9}
+</style>
+<section class="band nums" aria-label="Cifras del proyecto">
+ <div class="in" id="nums"></div>
+</section>
+
+<style>
+.role .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px)}
+.steps{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.steps li{background:var(--band);border-radius:16px;padding:14px 16px;font-weight:600}
+.steps b{display:block;color:var(--coral);font-weight:900}
+@media(max-width:860px){.role .in{grid-template-columns:1fr}}
+</style>
+<section class="band role">
+ <div class="in">
+  <div>
+   <h2>Mi rol: dirigir el proyecto y a la IA</h2>
+   <p>La IA ejecutó gran parte del trabajo técnico, como subir cientos de actividades, programar juegos o corregir preguntas. Mi trabajo fue decidir qué hacer, en qué orden y con qué criterio, revisar cada resultado en la plataforma real y pedir correcciones hasta que quedara bien para los alumnos.</p>
+   <p>Cuando la IA propuso algo que no funcionaba bien para los niños, lo probamos, lo medimos y lo descartamos. Más abajo cuento ese caso.</p>
+  </div>
+  <ol class="steps" id="steps"></ol>
+ </div>
+</section>
+
+<style>
+.feat{background:var(--band)}
+.feat .in{display:grid;gap:clamp(28px,4vw,56px)}
+.row{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(18px,3vw,40px);align-items:center}
+.row:nth-child(even) .txt{order:2}
+.row ul{padding-left:20px;margin:.4em 0 0}.row li{margin:.25em 0}
+.shot{background:var(--card);border-radius:18px;padding:8px;box-shadow:0 8px 24px rgba(11,36,64,.12)}
+.shot figcaption{font-size:14px;color:var(--soft);padding:8px 6px 2px}
+@media(max-width:860px){.row{grid-template-columns:1fr}.row:nth-child(even) .txt{order:0}}
+</style>
+<section class="band feat">
+ <div class="in" id="feat"></div>
+</section>
+
+<style>
+.gal .scroller{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
+.gal figure{flex:0 0 min(78vw,520px);scroll-snap-align:start;margin:0}
+.gal .ctl{display:flex;gap:10px;margin:12px 0 0}
+.gal .ctl button{font:800 16px Nunito,sans-serif;min-height:44px;min-width:44px;border-radius:999px;border:2px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;padding:0 18px}
+.gal .ctl button:focus-visible{outline:3px solid var(--coral)}
+</style>
+<section class="band gal">
+ <div class="in">
+  <h2>La Zona de juegos por dentro</h2>
+  <p>7 tipos de juegos para cada uno de los 7 módulos de las tres asignaturas, con estrellas, récords, niveles y 12 logros. Funcionan en computador y en celular.</p>
+  <div class="scroller" id="gal" tabindex="0" aria-label="Capturas de los juegos"></div>
+  <div class="ctl"><button id="prev" aria-label="Anterior">←</button><button id="next" aria-label="Siguiente">→</button></div>
+ </div>
+</section>
+
+<style>
+.case{background:#0b2440;color:#fff}
+.case .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px)}
+.case h2{color:#fff}
+.opt{display:grid;gap:10px}
+.opt div{border-radius:16px;padding:14px 16px;background:#16345a}
+.opt b{display:block}
+.opt .no b::before{content:"✕ ";color:var(--coral)}
+.opt .ok b::before{content:"✓ ";color:#69db7c}
+.opt small{display:block;opacity:.85;font-size:15px}
+@media(max-width:860px){.case .in{grid-template-columns:1fr}}
+</style>
+<section class="band case">
+ <div class="in">
+  <div>
+   <h2>Caso: ¿un chat con IA generativa para niños de 9 años?</h2>
+   <p>El colegio quería que Robi respondiera "como ChatGPT", sin presupuesto. Evalué tres caminos con criterios de costo, rendimiento y reglas de uso para menores.</p>
+   <p>La decisión fue mantener a Robi basado en reglas y en el material del colegio, que es gratis, rápido y nunca inventa. Además dejé documentado el camino correcto para usar IA cuando haya condiciones.</p>
+  </div>
+  <div class="opt" id="opt"></div>
+ </div>
+</section>
+
+<style>
+.tools .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.chips li{background:var(--band);border:2px solid var(--line);border-radius:999px;padding:6px 14px;font-weight:700}
+@media(max-width:860px){.tools .in{grid-template-columns:1fr}}
+footer{background:var(--sky);color:#0b2440;font-weight:700}
+</style>
+<section class="band tools">
+ <div class="in">
+  <div>
+   <h2>Herramientas y habilidades</h2>
+   <p>Administración de Moodle 4.5 (cursos, finalización, insignias, plugins, filtros y servicios web), páginas interactivas en HTML, CSS y JavaScript, diseño visual y trabajo dirigido con agentes de IA que operan el navegador.</p>
+  </div>
+  <ul class="chips" id="chips"></ul>
+ </div>
+</section>
+<footer class="band"><div class="in"><b>Javiera Quezada</b> · +56 9 4570 9461<br>Proyecto real en producción para un colegio online en Chile, 2026. Las capturas son de la plataforma en uso; las demos de esta página usan los mismos juegos y el mismo asistente.</div></footer>
+
+<script>
+{
+const tabs=[['Juegos · Historia','demo-juegos-historia.html'],['Juegos · Matemática','demo-juegos-matematica.html'],['Juegos · Ciencias','demo-juegos-ciencias.html'],['Robi, el asistente','demo-robi.html']];
+const T=document.getElementById('tabs'),F=document.getElementById('frame');
+T.innerHTML=tabs.map((t,i)=>`<button role="tab" id="tab${i}" aria-selected="${i===0}">${t[0]}</button>`).join('');
+T.querySelectorAll('button').forEach((b,i)=>b.addEventListener('click',()=>{T.querySelectorAll('button').forEach(x=>x.setAttribute('aria-selected','false'));b.setAttribute('aria-selected','true');F.src=tabs[i][1];}));
+
+const nums=[['3','asignaturas completas'],['21','módulos'],['168','clases con guía, video y evaluación'],['650+','preguntas revisadas'],['7','tipos de juegos'],['250+','preguntas de trivia'],['21','insignias'],['56','páginas de pistas']];
+document.getElementById('nums').innerHTML=nums.map(n=>`<div><b>${n[0]}</b><span>${n[1]}</span></div>`).join('');
+
+const steps=[['Definí','qué necesitaban los alumnos y la familia: material completo, fácil de usar y motivador.'],['Dirigí','a la IA por etapas: contenido, diseño, premios, ayuda, juegos.'],['Revisé','cada cambio en la plataforma real y pedí corregir lo que no estaba bien.'],['Decidí','qué publicar y qué descartar, con criterios de seguridad para niños y costo cero.']];
+document.getElementById('steps').innerHTML=steps.map(s=>`<li><b>${s[0]}</b>${s[1]}</li>`).join('');
+
+const feat=[
+ {t:'Un aula pensada para niños',d:'Tema visual propio con tipografía amable, fondo de colores suaves, portada de bienvenida y portadas ilustradas para cada asignatura.',l:['3 asignaturas listas y una cuarta en preparación','Cada clase sigue 4 pasos claros: video y presentación, guía, controlito y solucionario','Corrección de errores: claves de respuesta, fechas vencidas, recursos mal ubicados'],img:'portada',c:'Portada del aula con el nuevo diseño'},
+ {t:'Motivación que se nota',d:'Un sistema de premios que se activa solo cuando el alumno aprueba de verdad.',l:['21 insignias, una por prueba de módulo aprobada, con animación','Barra de progreso de colores en cada curso','Mensaje de ánimo al terminar cada clase','Certificado automático al aprobar los 7 módulos'],img:'certificado',c:'Certificado generado por la plataforma'},
+ {t:'Ayuda sin dar las respuestas',d:'Herramientas gratuitas para que el alumno avance solo, sin depender de un adulto todo el tiempo.',l:['56 páginas de pistas graduadas: Pista 1 y, si cuesta, Pista 2','Diccionario de 76 palabras que se marcan solas en las clases','Foro "Pregúntale a tu profe"'],img:'pistas',c:'Página de pistas de una clase'},
+ {t:'Robi, el asistente del curso',d:'Un chat que entiende cómo escriben los niños, incluso con errores de ortografía, y responde con el material del colegio.',l:['Encuentra cualquier clase y lleva directo a cada actividad','Explica unas 240 palabras y da pistas por ejercicio','Dice al alumno qué actividad le toca y cómo va','Responde con cuidado si un niño cuenta que está triste o en peligro'],img:'robi_pistas',c:'Robi dando pistas de una guía'}
+];
+document.getElementById('feat').innerHTML=feat.map(f=>`<div class="row"><div class="txt"><h3>${f.t}</h3><p>${f.d}</p><ul>${f.l.map(x=>`<li>${x}</li>`).join('')}</ul></div><figure class="shot"><img src="img-${f.img}.jpg" alt="${f.c}" loading="lazy"><figcaption>${f.c}</figcaption></figure></div>`).join('');
+
+const gal=[['juegos_aula','Zona de juegos dentro del aula'],['juegos_trivia','Trivia contrarreloj'],['juegos_mapa','Mapa interactivo de América'],['juegos_globo','Adivina la palabra'],['juegos_carrera','Carrera matemática'],['juegos_capas','Capas de la Tierra'],['juegos_premio','Pantalla de premio con estrellas y logros']];
+const G=document.getElementById('gal');
+G.innerHTML=gal.map(g=>`<figure class="shot"><img src="img-${g[0]}.jpg" alt="${g[1]}" loading="lazy"><figcaption>${g[1]}</figcaption></figure>`).join('');
+const go=d=>{const w=G.querySelector('figure').getBoundingClientRect().width+14;G.scrollBy({left:d*w,behavior:'smooth'});};
+document.getElementById('prev').addEventListener('click',()=>go(-1));document.getElementById('next').addEventListener('click',()=>go(1));
+G.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1);});
+
+const opt=[['no','IA dentro del computador del alumno','Gratis y privada, pero en un computador común con gráficos integrados no respondió en más de 2 minutos y congeló la página.'],['no','Conectar la API de Gemini o ChatGPT','La versión gratis de Gemini prohíbe usarla en sitios para menores de 18; ChatGPT cobra por uso y exige protecciones extra para niños.'],['ok','Robi basado en reglas y en el material del colegio','Costo cero, respuesta inmediata y nunca inventa. Para el futuro, la opción correcta es Gemini for Education con cuentas del colegio, si el colegio cumple los requisitos.']];
+document.getElementById('opt').innerHTML=opt.map(o=>`<div class="${o[0]}"><b>${o[1]}</b><small>${o[2]}</small></div>`).join('');
+
+const chips=['Moodle 4.5','Insignias y certificados','Finalización de actividades','HTML y CSS','JavaScript','SVG','Diseño visual','Gamificación','Agentes de IA (Claude)','Automatización del navegador','Evaluación de herramientas de IA','Seguridad infantil en línea'];
+document.getElementById('chips').innerHTML=chips.map(c=>`<li>${c}</li>`).join('');
+}
+</script>
+</body>
+</html>
